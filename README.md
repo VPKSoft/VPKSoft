@@ -12,4 +12,3 @@ My current interest is cross platform Desktop software with HTML/JavaScript UI a
 * Linting: [Biome](https://biomejs.dev)
 * C# development: [Rider](https://www.jetbrains.com/rider/)
 * Rust: [RustRover](https://www.jetbrains.com/rust/) or [VS Code](https://code.visualstudio.com) - I haven't decided yet which I prefer more ⚖️
-* AI: [Codeium](https://codeium.com), because it offers a free license for individual use, so for OSS development it is a good option 👍
